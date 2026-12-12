@@ -25,3 +25,6 @@ ScienceWorld,Qwen3.5-9B,test,own_retrieval,48.2,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,random_location_OPD,62.2,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,goal_no_location_SFT,80.1,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,goal_no_location_OPD,77.1,complete
+ALFWorld,Qwen3.5-4B,valid_unseen,location_only_SFT,60.9,complete
+ALFWorld,Qwen3.5-4B,valid_unseen,rescued_success_SFT,79.1,complete
+ALFWorld,Qwen3.5-4B,valid_unseen,matched_all_success_SFT,69.9,complete
