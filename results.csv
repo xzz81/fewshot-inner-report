@@ -11,7 +11,6 @@ ALFWorld,Qwen3.5-4B,valid_unseen,RFT,51.5,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,fixed_location_SFT,84.6,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,random_location_SFT,77.4,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,fixed_location_OPD,75.4,complete
-ALFWorld,Qwen3.5-4B,valid_unseen,random_location_OPD,,running
 ALFWorld,Qwen3.5-9B,valid_unseen,base,56.5,complete
 ALFWorld,Qwen3.5-9B,valid_unseen,own_retrieval_location,87.6,complete
 WebShop,Qwen3.5-4B,test,base,24.0,complete
@@ -28,3 +27,4 @@ ALFWorld,Qwen3.5-4B,valid_unseen,goal_no_location_OPD,77.1,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,location_only_SFT,60.9,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,rescued_success_SFT,79.1,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,matched_all_success_SFT,69.9,complete
+ALFWorld,Qwen3.5-4B,valid_unseen,location_only_OPD,54.0,complete
