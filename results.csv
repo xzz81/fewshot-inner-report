@@ -31,6 +31,7 @@ ALFWorld,Qwen3.5-4B,valid_unseen,location_only_OPD,54.0,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,ETO_expert_SFT,85.3,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,ETO_adapted_DPO,87.8,complete
 WebShop,Qwen3.5-4B,test500_fixed_goals,base,24.7,complete_fixed_goal_manifest
-WebShop,Qwen3.5-4B,test500_fixed_goals,own_library_teacher,31.9,provisional_library_connection_failures
+WebShop,Qwen3.5-4B,test500_fixed_goals,own_library_teacher_v1,31.9,superseded_library_connection_failures
 WebShop,Qwen3.5-9B,test500_fixed_goals,base,26.3,complete_fixed_goal_manifest
 WebShop,Qwen3.5-9B,test500_fixed_goals,own_library_teacher,31.3,complete_fixed_goal_manifest
+WebShop,Qwen3.5-4B,test500_fixed_goals,own_library_teacher_v2,31.3,complete
