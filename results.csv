@@ -28,3 +28,5 @@ ALFWorld,Qwen3.5-4B,valid_unseen,location_only_SFT,60.9,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,rescued_success_SFT,79.1,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,matched_all_success_SFT,69.9,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,location_only_OPD,54.0,complete
+ALFWorld,Qwen3.5-4B,valid_unseen,ETO_expert_SFT,85.3,complete
+ALFWorld,Qwen3.5-4B,valid_unseen,ETO_adapted_DPO,87.8,complete
