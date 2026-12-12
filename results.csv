@@ -13,10 +13,10 @@ ALFWorld,Qwen3.5-4B,valid_unseen,random_location_SFT,77.4,complete
 ALFWorld,Qwen3.5-4B,valid_unseen,fixed_location_OPD,75.4,complete
 ALFWorld,Qwen3.5-9B,valid_unseen,base,56.5,complete
 ALFWorld,Qwen3.5-9B,valid_unseen,own_retrieval_location,87.6,complete
-WebShop,Qwen3.5-4B,test,base,24.0,complete
-WebShop,Qwen3.5-4B,test,own_retrieval,33.0,complete
-WebShop,Qwen3.5-9B,test,base,24.7,complete
-WebShop,Qwen3.5-9B,test,own_retrieval,31.8,complete
+WebShop,Qwen3.5-4B,test,base,24.0,legacy_unmatched_price_constraints
+WebShop,Qwen3.5-4B,test,own_retrieval,33.0,legacy_unmatched_price_constraints
+WebShop,Qwen3.5-9B,test,base,24.7,legacy_unmatched_price_constraints
+WebShop,Qwen3.5-9B,test,own_retrieval,31.8,legacy_unmatched_price_constraints
 ScienceWorld,Qwen3.5-4B,test,base,19.7,complete
 ScienceWorld,Qwen3.5-4B,test,own_retrieval,40.6,complete
 ScienceWorld,Qwen3.5-9B,test,base,24.1,complete
