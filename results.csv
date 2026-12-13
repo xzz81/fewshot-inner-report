@@ -35,3 +35,7 @@ WebShop,Qwen3.5-4B,test500_fixed_goals,own_library_teacher_v1,31.9,superseded_li
 WebShop,Qwen3.5-9B,test500_fixed_goals,base,26.3,complete_fixed_goal_manifest
 WebShop,Qwen3.5-9B,test500_fixed_goals,own_library_teacher,31.3,complete_fixed_goal_manifest
 WebShop,Qwen3.5-4B,test500_fixed_goals,own_library_teacher_v2,31.3,complete
+ScienceWorld,Qwen3.5-4B,test,teacher_SFT,42.6,complete
+ScienceWorld,Qwen3.5-4B,dev,base,21.5,complete
+ScienceWorld,Qwen3.5-4B,dev,own_retrieval,48.4,complete
+ScienceWorld,Qwen3.5-4B,dev,teacher_SFT,48.9,complete
