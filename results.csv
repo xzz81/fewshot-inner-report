@@ -71,3 +71,5 @@ ScienceWorld,Qwen3.5-9B,test,self_SFT_equal_successes,29.52,complete
 ScienceWorld,Qwen3.5-9B,dev,self_SFT_equal_successes,33.20,complete
 ScienceWorld,Qwen3.5-9B,test,self_SFT_equal_query_rollouts,24.48,complete
 ScienceWorld,Qwen3.5-9B,dev,self_SFT_equal_query_rollouts,27.03,complete
+ScienceWorld,Qwen3.5-9B,test,self_SFT_equal_total_rollouts,33.33,complete
+ScienceWorld,Qwen3.5-9B,dev,self_SFT_equal_total_rollouts,35.01,complete
