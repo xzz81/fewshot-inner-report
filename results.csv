@@ -55,3 +55,11 @@ WebShop,Qwen3.5-4B,dev500_fixed_goals,own_library_teacher_v2,26.4,complete
 WebShop,Qwen3.5-4B,dev500_fixed_goals,teacher_SFT_v2,26.6,complete
 WebShop,Qwen3.5-4B,test500_fixed_goals,self_SFT_equal_successes_v2,24.9,complete
 WebShop,Qwen3.5-4B,dev500_fixed_goals,self_SFT_equal_successes_v2,20.4,complete
+WebShop,Qwen3.5-4B,test500_fixed_goals,OPD_v2,32.9,complete
+WebShop,Qwen3.5-4B,dev500_fixed_goals,OPD_v2,28.4,complete
+WebShop,Qwen3.5-4B,test500_fixed_goals,RFT_v2,20.9,complete
+WebShop,Qwen3.5-4B,dev500_fixed_goals,RFT_v2,19.0,complete
+WebShop,Qwen3.5-4B,test500_fixed_goals,self_SFT_equal_query_rollouts_v2,26.9,complete
+WebShop,Qwen3.5-4B,dev500_fixed_goals,self_SFT_equal_query_rollouts_v2,23.8,complete
+WebShop,Qwen3.5-4B,test500_fixed_goals,self_SFT_equal_total_rollouts_v2,26.5,complete
+WebShop,Qwen3.5-4B,dev500_fixed_goals,self_SFT_equal_total_rollouts_v2,27.6,complete
