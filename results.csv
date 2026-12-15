@@ -77,3 +77,7 @@ ScienceWorld,Qwen3.5-9B,test,teacher_OPD,42.56,complete
 ScienceWorld,Qwen3.5-9B,dev,teacher_OPD,47.36,complete
 ScienceWorld,Qwen3.5-9B,test,RFT,29.03,complete
 ScienceWorld,Qwen3.5-9B,dev,RFT,34.11,complete
+WebShop,Qwen3.5-9B,test500_fixed_goals,teacher_SFT,30.2,complete_fixed_goal_manifest
+WebShop,Qwen3.5-9B,dev500_fixed_goals,base,21.8,complete_fixed_goal_manifest
+WebShop,Qwen3.5-9B,dev500_fixed_goals,own_library_teacher,28.4,complete_fixed_goal_manifest
+WebShop,Qwen3.5-9B,dev500_fixed_goals,teacher_SFT,23.8,complete_fixed_goal_manifest
