@@ -89,3 +89,5 @@ WebShop,Qwen3.5-9B,test500_fixed_goals,self_SFT_equal_total_rollouts,25.3,comple
 WebShop,Qwen3.5-9B,dev500_fixed_goals,self_SFT_equal_total_rollouts,19.8,complete
 WebShop,Qwen3.5-9B,test500_fixed_goals,OPD,32.8,complete
 WebShop,Qwen3.5-9B,dev500_fixed_goals,OPD,25.2,complete
+WebShop,Qwen3.5-9B,test500_fixed_goals,RFT,24.5,complete
+WebShop,Qwen3.5-9B,dev500_fixed_goals,RFT,17.2,complete
