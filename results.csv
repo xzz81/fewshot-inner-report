@@ -83,3 +83,5 @@ WebShop,Qwen3.5-9B,dev500_fixed_goals,own_library_teacher,28.4,complete_fixed_go
 WebShop,Qwen3.5-9B,dev500_fixed_goals,teacher_SFT,23.8,complete_fixed_goal_manifest
 WebShop,Qwen3.5-9B,test500_fixed_goals,self_SFT_equal_successes,21.9,complete
 WebShop,Qwen3.5-9B,dev500_fixed_goals,self_SFT_equal_successes,16.0,complete
+WebShop,Qwen3.5-9B,test500_fixed_goals,self_SFT_equal_query_rollouts,27.7,complete
+WebShop,Qwen3.5-9B,dev500_fixed_goals,self_SFT_equal_query_rollouts,24.6,complete
